@@ -6,6 +6,8 @@ This project uses the format from [Keep a Changelog](https://keepachangelog.com/
 
 ## [Unreleased]
 
+## [2.0.0.1] - 2026-12-15
+
 ### Changed
 
 - Allow the latest `aeson`, `hedgehog`, `parser-combinators`, and `tar`.
